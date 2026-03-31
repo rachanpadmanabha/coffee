@@ -1,35 +1,97 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+/*
+ * COORG COFFEE — "From Mist to Cup"
+ *
+ * ASSET INVENTORY:
+ * ─────────────────────────────────────────────────
+ * IMAGES (PNG):
+ *   coffe1.png        → Roasted beans texture         → Gallery, Stats bg
+ *   coffee2.png       → Coffee cherries (dark bg)      → Gallery
+ *   coffee3.png       → Misty mountain sunrise         → Hero (main)
+ *   coffee4.png       → Aerial estate house            → Story, Sustainability
+ *   coffee5.png       → Roasting machine               → Gallery
+ *   coffee6.png       → Sun-drying beds                → Journey (Stage 5)
+ *   coffee7.png       → Beans in water                 → Journey (Stage 4)
+ *   coffee8.png       → Hands picking cherries         → Journey (Stage 3), Gallery
+ *   coffee178o.png    → Cherries on branch             → Journey (Stage 2), Story
+ *   erg.png           → Grinder/roaster machine        → Journey (Stage 6)
+ *   ergf.png          → Parchment beans pile           → Gallery
+ *   fawef.png         → Brass scoop with beans         → Gallery
+ *   fwefwrf.png       → Steaming espresso cup          → Journey (Stage 7)
+ *   hwlrkhgl.png      → Green unprocessed cherries     → Journey (Stage 1)
+ *   ljhbwlrgfb.png    → Red cherries close-up          → Gallery
+ *   ljknr.png         → Ground coffee + steam          → Gallery
+ *   offwe84.png       → Hands sorting cherries         → Gallery
+ *   stehes.png        → Basket of harvested cherries   → Gallery
+ *   uhluhwrg.png      → Shade plantation sunlight      → Terroir, Story
+ *   weth.png          → Hands holding basket           → Story, Gallery
+ *   3h2rbfkhjb.png    → Barista latte art              → Brew section
+ *
+ * GIFS:
+ *   giphy.gif                                      → unused (ambient)
+ *   original-74dc23e7da871c6e78433408b10edd2a.gif  → unused (ambient)
+ *
+ * LOTTIE:
+ *   Recreating Shingo Suzuki's Coffee Loader.lottie → Loader
+ *   Coffee Beans.lottie                             → (available)
+ *   Coffee love.lottie                              → Footer
+ *   Morning Coffee.lottie                           → (available)
+ *   coffee_break.lottie                             → Stats section
+ * ─────────────────────────────────────────────────
+ */
 
-function App() {
-  const [count, setCount] = useState(0)
+import { useState } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+import Loader from './components/Loader';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Story from './components/Story';
+import Journey from './components/Journey';
+import Terroir from './components/Terroir';
+import Gallery from './components/Gallery';
+import Process from './components/Process';
+import Stats from './components/Stats';
+import Sustainability from './components/Sustainability';
+import Brew from './components/Brew';
+import Footer from './components/Footer';
+
+gsap.registerPlugin(ScrollTrigger);
+gsap.defaults({ ease: 'power3.out', duration: 0.9 });
+
+const hasVisitedBefore = typeof window !== 'undefined' && localStorage.getItem('coorg-visited') === 'true';
+
+export default function App() {
+  const [loaded, setLoaded] = useState(hasVisitedBefore);
+  const [showLoader, setShowLoader] = useState(!hasVisitedBefore);
+
+  const handleLoaderComplete = () => {
+    setShowLoader(false);
+    setLoaded(true);
+  };
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
+      {showLoader && <Loader onComplete={handleLoaderComplete} />}
 
-export default App
+      {loaded && (
+        <>
+          <Navbar />
+          <main>
+            <Hero />
+            <Story />
+            <Journey />
+            <Terroir />
+            <Gallery />
+            <Process />
+            <Stats />
+            <Sustainability />
+            <Brew />
+          </main>
+          <Footer />
+          <div className="grain-overlay" aria-hidden="true" />
+        </>
+      )}
+    </>
+  );
+}
