@@ -28,6 +28,8 @@
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
+  -webkit-user-select: none;
+  user-select: none;
   padding: 0;
 }
 
@@ -93,6 +95,8 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--color-parchment);
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
+    -webkit-user-select: text;
+    user-select: text;
   }
 
   .order-input::placeholder {
