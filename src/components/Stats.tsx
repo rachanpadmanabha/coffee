@@ -5,7 +5,7 @@ import coffeeBreakLottie from '../assets/coffee_break.lottie';
 const STATS: { end: number; suffix: string; label: string; note?: string }[] = [
   { end: 2, suffix: ' Acres', label: 'Estate Size' },
   { end: 1200, suffix: '+', label: 'Coffee Trees', note: 'High-density shade planting — interplanted with pepper and cardamom' },
-  { end: 500, suffix: 'kg', label: 'Annual Yield' },
+  { end: 2000, suffix: 'kg', label: 'Annual Yield' },
   { end: 6, suffix: 'th Gen', label: 'Family Legacy' },
 ];
 
