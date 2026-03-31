@@ -32,7 +32,7 @@ export default function OrderPage() {
 
       <section className="px-6 lg:px-16 xl:px-24 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-          {/* Left — Product Selection (sticky on desktop) */}
+          {/* Left - Product Selection (sticky on desktop) */}
           <div className="lg:sticky lg:top-20 space-y-6">
             <ProductSelector
               bagSize={form.bagSize}
@@ -57,7 +57,7 @@ export default function OrderPage() {
             />
           </div>
 
-          {/* Right — Contact & Delivery (natural scroll) */}
+          {/* Right - Contact & Delivery (natural scroll) */}
           <div className="space-y-6">
             <ContactForm
               name={form.name}

@@ -29,7 +29,7 @@ const CARDS = [
     stat: '40%+',
     title: 'Shade Cover',
     description:
-      'Native silver oak, rosewood, and jackfruit trees form a living canopy — regulating temperature, enriching soil with leaf litter, and sheltering bird populations.',
+      'Native silver oak, rosewood, and jackfruit trees form a living canopy - regulating temperature, enriching soil with leaf litter, and sheltering bird populations.',
   },
 ];
 
@@ -83,7 +83,7 @@ export default function Terroir() {
             The Land Speaks
           </h2>
           <p className="text-parchment text-lg leading-relaxed font-body">
-            Terroir is the taste of place — the sum of soil, altitude, rainfall,
+            Terroir is the taste of place - the sum of soil, altitude, rainfall,
             and shade that makes one estate's coffee unmistakably different from
             another. In Coorg, the volcanic laterite soil, the monsoon rhythm,
             and the biodiversity of the Western Ghats conspire to produce a cup

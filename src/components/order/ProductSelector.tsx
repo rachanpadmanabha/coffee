@@ -1,4 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
+import { Lightbulb } from 'lucide-react';
 import type { BagSize, RoastLevel, GrindType } from '../../hooks/useOrderForm';
 import beansImg from '../../assets/fawef.png';
 
@@ -19,9 +20,9 @@ const GRIND_OPTIONS: GrindType[] = [
 
 function getGrindHint(roast: RoastLevel, grind: GrindType): string | null {
   if (roast === 'Light' && grind === 'Espresso Grind')
-    return 'Light roast as espresso can taste sour — Medium works better.';
+    return 'Light roast as espresso can taste sour - Medium works better.';
   if (roast === 'Dark' && grind === 'Filter Grind')
-    return 'Dark roast filter can be quite heavy — try Medium for balance.';
+    return 'Dark roast filter can be quite heavy - try Medium for balance.';
   return null;
 }
 
@@ -102,7 +103,7 @@ export default function ProductSelector({
         <div className="aspect-[16/9] overflow-hidden">
           <img
             src={beansImg}
-            alt="Coorg Estate Blend — brass scoop with roasted beans"
+            alt="Coorg Estate Blend - brass scoop with roasted beans"
             className="w-full h-full object-cover"
             loading="eager"
           />
@@ -135,7 +136,7 @@ export default function ProductSelector({
               selected={bagSize === opt.size}
               onClick={() => setBagSize(opt.size)}
             >
-              {opt.size} — ₹{opt.price}
+              {opt.size} - ₹{opt.price}
             </Chip>
           ))}
         </div>
@@ -194,7 +195,7 @@ export default function ProductSelector({
                 marginTop: 6,
               }}
             >
-              💡 {hint}
+              <Lightbulb size={16} className="inline-block align-text-bottom mr-1" /> {hint}
             </motion.p>
           )}
         </AnimatePresence>

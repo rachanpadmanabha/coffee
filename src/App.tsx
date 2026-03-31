@@ -1,5 +1,5 @@
 /*
- * COORG COFFEE — "From Mist to Cup"
+ * COORG COFFEE - "From Mist to Cup"
  *
  * ASSET INVENTORY:
  * ─────────────────────────────────────────────────

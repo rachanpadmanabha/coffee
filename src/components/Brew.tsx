@@ -51,7 +51,7 @@ const METHODS = [
       'Look for tiger-striping crema',
       'Serve immediately',
     ],
-    notes: 'Dark chocolate, black pepper, wild cardamom — thick crema with red-brown hue',
+    notes: 'Dark chocolate, black pepper, wild cardamom - thick crema with red-brown hue',
   },
 ];
 
@@ -70,7 +70,7 @@ export default function Brew() {
               Brew Like We Do
             </h2>
             <p className="text-parchment text-lg mb-8 leading-relaxed font-body">
-              Coorg coffee rewards patience. These are our tested recipes —
+              Coorg coffee rewards patience. These are our tested recipes -
               designed to unlock the estate's signature notes of dark chocolate,
               black pepper, and wild cardamom.
             </p>

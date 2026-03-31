@@ -82,7 +82,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
-          Kodagu, Karnataka &mdash; Western Ghats
+          Kodagu, Karnataka - Western Ghats
         </motion.p>
 
         <h1 className="font-display italic text-display-xl text-parchment mb-8">
@@ -126,7 +126,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 1.5 }}
         >
           A single-estate story of shade-grown coffee, monsoon mist, and six
-          generations of craft — from 1,000 metres above sea level
+          generations of craft - from 1,000 metres above sea level
         </motion.p>
 
         <motion.div

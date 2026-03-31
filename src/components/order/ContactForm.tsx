@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Leaf, Clock, MessageCircle } from 'lucide-react';
+import { Leaf, Clock, MessageCircle, Lock } from 'lucide-react';
 
 interface Props {
   name: string;
@@ -230,7 +230,7 @@ export default function ContactForm({
           Place Order via WhatsApp
         </motion.button>
         <p className="text-center text-xs font-body text-mist/50 mt-3">
-          🔒 Your details are shared only with the farm. No spam, ever.
+          <Lock size={16} className="inline-block align-text-bottom mr-1" /> Your details are shared only with the farm. No spam, ever.
         </p>
       </div>
     </motion.div>

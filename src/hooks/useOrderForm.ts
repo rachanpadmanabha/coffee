@@ -11,9 +11,9 @@ const BAG_PRICES: Record<BagSize, number> = {
 };
 
 const ROAST_DESCRIPTIONS: Record<RoastLevel, string> = {
-  Light: 'Bright and fruity — highlights the citrus and florals',
-  Medium: 'Balanced and complex — the Coorg sweet spot',
-  Dark: 'Bold and smoky — full chocolate and spice body',
+  Light: 'Bright and fruity - highlights the citrus and florals',
+  Medium: 'Balanced and complex - the Coorg sweet spot',
+  Dark: 'Bold and smoky - full chocolate and spice body',
 };
 
 interface FormErrors {
@@ -74,7 +74,7 @@ export default function useOrderForm() {
     if (!isValid()) return;
 
     const message = encodeURIComponent(
-      `🌿 New Order — Coorg Coffee Estate\n\nProduct: Estate Blend\nSize: ${bagSize} × ${qty}\nRoast: ${roast}\nGrind: ${grind}\n\nCustomer: ${name.trim()}\nPhone: ${phone.trim()}\nEmail: ${email.trim()}\n\nDelivery:\n${address.trim()}\n${city.trim()}, ${state.trim()} — ${pincode.trim()}\n${notes.trim() ? `\nNotes: ${notes.trim()}` : ''}\n\nOrder Total: ₹${total} ${shipping === 0 ? '(Free shipping)' : '(+ ₹80 shipping)'}`
+      `New Order - Coorg Coffee Estate\n\nProduct: Estate Blend\nSize: ${bagSize} × ${qty}\nRoast: ${roast}\nGrind: ${grind}\n\nCustomer: ${name.trim()}\nPhone: ${phone.trim()}\nEmail: ${email.trim()}\n\nDelivery:\n${address.trim()}\n${city.trim()}, ${state.trim()} - ${pincode.trim()}\n${notes.trim() ? `\nNotes: ${notes.trim()}` : ''}\n\nOrder Total: ₹${total} ${shipping === 0 ? '(Free shipping)' : '(+ ₹80 shipping)'}`
     );
 
     window.open(`https://wa.me/91XXXXXXXXXX?text=${message}`, '_blank');

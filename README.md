@@ -1,6 +1,6 @@
-# Coorg Coffee — "From Mist to Cup"
+# Coorg Coffee - "From Mist to Cup"
 
-A cinematic, scroll-driven storytelling website celebrating single-estate shade-grown coffee from Kodagu (Coorg), Karnataka — nestled in India's Western Ghats at 1,000 metres above sea level.
+A cinematic, scroll-driven storytelling website celebrating single-estate shade-grown coffee from Kodagu (Coorg), Karnataka - nestled in India's Western Ghats at 1,000 metres above sea level.
 
 Built as an immersive digital experience that traces the journey of a coffee cherry from seedling to cup, through six generations of craft.
 
@@ -24,7 +24,7 @@ Built as an immersive digital experience that traces the journey of a coffee che
 
 ## Overview
 
-Coorg Coffee is a single-page React application that uses scroll-driven animations, parallax imagery, and rich typography to tell the story of a family-run coffee estate in India's Western Ghats. The site is entirely front-end — no backend, no CMS — designed as a premium brand showcase.
+Coorg Coffee is a single-page React application that uses scroll-driven animations, parallax imagery, and rich typography to tell the story of a family-run coffee estate in India's Western Ghats. The site is entirely front-end - no backend, no CMS - designed as a premium brand showcase.
 
 **Key highlights:**
 
@@ -47,11 +47,11 @@ Coorg Coffee is a single-page React application that uses scroll-driven animatio
 |---|---------|-----------|-------------|
 | 0 | **Loader** | `Loader` | Lottie coffee animation with staggered "COORG" letter reveal; skippable, shown only on first visit (persisted via `localStorage`) |
 | 1 | **Hero** | `Hero` | Full-viewport parallax image of misty Western Ghats sunrise, animated headline, altitude / rainfall / latitude counters |
-| 2 | **Origin Story** | `Story` | Four horizontal-scroll panels covering Geography, The Farm, Varietals, and Legacy — pinned scroll on desktop, stacked on mobile |
+| 2 | **Origin Story** | `Story` | Four horizontal-scroll panels covering Geography, The Farm, Varietals, and Legacy - pinned scroll on desktop, stacked on mobile |
 | 3 | **Journey** | `Journey` | Seven-stage vertical timeline (Planting → Growing → Harvest → Pulping → Sun Drying → Milling → Roasting) with alternating layout and an animated progress line |
 | 4 | **Terroir** | `Terroir` | Parallax plantation background with three glassmorphism stat cards (Altitude, Rainfall, Shade Cover) |
 | 5 | **Gallery** | `Gallery` | Masonry-style photo grid (12 images) with hover captions and a full-screen lightbox with keyboard navigation |
-| 6 | **Process** | `Process` | Tabbed interface comparing Washed, Natural, and Honey processing methods — each with step cards, timeline, flavor profile, and grind recommendation |
+| 6 | **Process** | `Process` | Tabbed interface comparing Washed, Natural, and Honey processing methods - each with step cards, timeline, flavor profile, and grind recommendation |
 | 7 | **Stats** | `Stats` | Animated counters for estate metrics (2 Acres, 1,200+ Trees, 500kg Yield, 6th Generation) with a background Lottie animation |
 | 8 | **Sustainability** | `Sustainability` | Four practice cards (Shade-Grown, Zero Pesticides, Water Recycling, Wildlife Corridor) alongside an aerial estate image |
 | 9 | **Brew Guide** | `Brew` | Three detailed recipe cards (Pour Over, French Press, Espresso) with ratio/temp/time specs, step-by-step instructions, and tasting notes |
@@ -154,7 +154,7 @@ npm run preview   # Preview the production build locally
 
 | Token | Hex | Usage |
 |-------|-----|-------|
-| `soil` | `#1C1208` | Primary background — deep earth brown |
+| `soil` | `#1C1208` | Primary background - deep earth brown |
 | `bark` | `#3B2212` | Section alternates, secondary backgrounds |
 | `cherry` | `#8B2500` | CTA buttons, accent highlights |
 | `parchment` | `#F5ECD7` | Primary text, headings |
@@ -174,10 +174,10 @@ npm run preview   # Preview the production build locally
 
 Font sizes use `clamp()` for fluid scaling:
 
-- `display-xl`: `clamp(3rem, 8vw, 7rem)` — Hero headline
-- `display-lg`: `clamp(2.5rem, 6vw, 5rem)` — Section titles
-- `display-md`: `clamp(2rem, 4vw, 3.5rem)` — Sub-section titles
-- `stat`: `clamp(2.5rem, 6vw, 5rem)` — Stat counters
+- `display-xl`: `clamp(3rem, 8vw, 7rem)` - Hero headline
+- `display-lg`: `clamp(2.5rem, 6vw, 5rem)` - Section titles
+- `display-md`: `clamp(2rem, 4vw, 3.5rem)` - Sub-section titles
+- `stat`: `clamp(2.5rem, 6vw, 5rem)` - Stat counters
 
 ---
 
@@ -227,7 +227,7 @@ Used for enter/exit transitions, hover micro-interactions, and staggered reveals
 
 ## Accessibility
 
-- All animations respect `prefers-reduced-motion` — animations are disabled entirely when the user has reduced motion enabled
+- All animations respect `prefers-reduced-motion` - animations are disabled entirely when the user has reduced motion enabled
 - Semantic HTML: `<section>`, `<nav>`, `<main>`, `<footer>`, `<dialog>`
 - ARIA attributes: `aria-label` on interactive elements, `aria-hidden` on decorative elements, `role="tablist"` / `role="tab"` / `role="tabpanel"` on the Process section
 - Keyboard navigation: Lightbox supports arrow keys, all interactive elements are focusable

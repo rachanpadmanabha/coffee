@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { Leaf, Droplets, Bird, Shield } from 'lucide-react';
+import { Leaf, Bug, Recycle, Trees } from 'lucide-react';
 import { useInView } from '../hooks/useInView';
 import coffee4 from '../assets/coffee4.png';
 
@@ -10,17 +10,17 @@ const POINTS = [
     description: 'Every plant grows beneath native silver oak, rosewood, and jackfruit canopy.',
   },
   {
-    icon: Shield,
+    icon: Bug,
     title: 'Zero Pesticides',
     description: 'Companion planting with pepper and cardamom creates natural pest deterrence.',
   },
   {
-    icon: Droplets,
+    icon: Recycle,
     title: 'Water Recycling',
-    description: 'Pulping water is filtered and returned to the estate — zero discharge.',
+    description: 'Pulping water is filtered and returned to the estate - zero discharge.',
   },
   {
-    icon: Bird,
+    icon: Trees,
     title: 'Wildlife Corridor',
     description: 'Buffer zones protect elephants, giant squirrels, and endemic birds.',
   },
@@ -40,7 +40,7 @@ export default function Sustainability() {
               Grown with Care
             </h2>
             <p className="text-parchment text-lg mb-10 leading-relaxed font-body">
-              We believe the best coffee comes from land that's cared for — not
+              We believe the best coffee comes from land that's cared for - not
               exploited. Our practices aren't marketing; they're survival. The
               same soil that feeds our trees will feed our grandchildren's.
             </p>

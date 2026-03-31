@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Sprout, Leaf, Cherry, Droplets, Sun, Scale, Coffee } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 
 import hwlrkhgl from '../assets/hwlrkhgl.png';
@@ -13,76 +15,99 @@ import fwefwrf from '../assets/fwefwrf.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
+const StageIcon = ({ icon: Icon }: { icon: LucideIcon }) => (
+  <div style={{
+    width: '48px',
+    height: '48px',
+    borderRadius: '50%',
+    border: '1px solid rgba(201,146,42,0.35)',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    background: 'var(--color-soil, #1C1208)',
+    flexShrink: 0,
+    position: 'relative',
+  }}>
+    <div style={{
+      position: 'absolute',
+      inset: 0,
+      borderRadius: '50%',
+      background: 'rgba(201,146,42,0.08)',
+    }} />
+    <Icon size={20} color="var(--color-gold)" style={{ position: 'relative' }} />
+  </div>
+);
+
 const STAGES = [
   {
     number: '01',
     season: 'Jan – Mar',
     title: 'Planting & Nursery',
     description:
-      'Seeds from the finest cherries are germinated in shaded nursery beds. Over 8–10 months, the saplings develop under careful watch — watered by hand, shielded from direct sun, hardened for the slopes ahead.',
+      'Seeds from the finest cherries are germinated in shaded nursery beds. Over 8–10 months, the saplings develop under careful watch - watered by hand, shielded from direct sun, hardened for the slopes ahead.',
     image: hwlrkhgl,
     alt: 'Green coffee seedlings in nursery beds ready for planting on the Coorg estate',
-    icon: '🌱',
+    icon: Sprout,
   },
   {
     number: '02',
     season: 'Apr – Sep',
     title: 'Growing & Shade Canopy',
     description:
-      'Young plants join the canopy of silver oak and rosewood. The monsoon arrives — 2,500mm of rain drenching the slopes. The shade trees regulate temperature and moisture, while pepper vines climb alongside, a companion crop perfuming the air with spice.',
+      'Young plants join the canopy of silver oak and rosewood. The monsoon arrives - 2,500mm of rain drenching the slopes. The shade trees regulate temperature and moisture, while pepper vines climb alongside, a companion crop perfuming the air with spice.',
     image: coffee178o,
     alt: 'Coffee cherries growing under shade canopy, both red ripe and green on the branch',
-    icon: '🌿',
+    icon: Leaf,
   },
   {
     number: '03',
     season: 'Nov – Jan',
     title: 'The Harvest',
     description:
-      'Every cherry is hand-picked at peak ripeness — only the deep crimson ones make the cut. Our pickers work the slopes with woven baskets, selecting each fruit individually. One tree yields about 2–3 kilograms of cherries, enough for just 400 grams of roasted coffee.',
+      'Every cherry is hand-picked at peak ripeness - only the deep crimson ones make the cut. Our pickers work the slopes with woven baskets, selecting each fruit individually. One tree yields about 2–3 kilograms of cherries, enough for just 400 grams of roasted coffee.',
     image: coffee8,
     alt: 'Experienced hands carefully picking ripe red coffee cherries from the branch',
-    icon: '🫐',
+    icon: Cherry,
   },
   {
     number: '04',
     season: 'Within 24 Hours',
     title: 'Pulping & Wet Process',
     description:
-      'Within hours of harvest, cherries pass through the pulper — a mechanical process that separates the fruit from the bean. The beans are then fermented in water tanks for 24–36 hours, breaking down the mucilage and developing the signature clean acidity of washed Coorg coffee.',
+      'Within hours of harvest, cherries pass through the pulper - a mechanical process that separates the fruit from the bean. The beans are then fermented in water tanks for 24–36 hours, breaking down the mucilage and developing the signature clean acidity of washed Coorg coffee.',
     image: coffee7,
     alt: 'Green coffee beans submerged in water during the wet washing process',
-    icon: '💧',
+    icon: Droplets,
   },
   {
     number: '05',
     season: '2 – 3 Weeks',
     title: 'Sun Drying',
     description:
-      'Washed beans are spread on raised drying beds under the Coorg sun. Workers rake them every few hours, ensuring even drying. Over two to three weeks, the moisture content drops from 60% to a precise 11–12% — the sweet spot for storage and flavour preservation.',
+      'Washed beans are spread on raised drying beds under the Coorg sun. Workers rake them every few hours, ensuring even drying. Over two to three weeks, the moisture content drops from 60% to a precise 11–12% - the sweet spot for storage and flavour preservation.',
     image: coffee6,
     alt: 'Parchment coffee beans laid out on sun-drying beds under clear blue sky',
-    icon: '☀️',
+    icon: Sun,
   },
   {
     number: '06',
     season: 'Pre-Export',
     title: 'Milling & Grading',
     description:
-      'The dried parchment is hulled to reveal the green bean within. Gravity tables, screens, and trained eyes sort by size, density, and defect count. Only AA-grade beans — the largest, densest, most uniform — earn the estate mark.',
+      'The dried parchment is hulled to reveal the green bean within. Gravity tables, screens, and trained eyes sort by size, density, and defect count. Only AA-grade beans - the largest, densest, most uniform - earn the estate mark.',
     image: erg,
     alt: 'Precision coffee grading and milling machine in warm brass and iron',
-    icon: '⚖️',
+    icon: Scale,
   },
   {
     number: '07',
     season: 'Your Cup',
     title: 'Roasting & Brewing',
     description:
-      'Green beans enter the drum roaster at 200°C. Over 12–14 minutes, Maillard reactions transform raw potential into dark chocolate, black pepper, and wild cardamom. The first crack signals medium roast; we pull just past it — the Coorg sweet spot.',
+      'Green beans enter the drum roaster at 200°C. Over 12–14 minutes, Maillard reactions transform raw potential into dark chocolate, black pepper, and wild cardamom. The first crack signals medium roast; we pull just past it - the Coorg sweet spot.',
     image: fwefwrf,
     alt: 'A steaming cup of freshly brewed Coorg coffee with rich crema, surrounded by beans',
-    icon: '☕',
+    icon: Coffee,
   },
 ];
 
@@ -152,10 +177,8 @@ export default function Journey() {
                   key={stage.number}
                   className="journey-stage relative grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center pl-12 md:pl-0"
                 >
-                  <div className="absolute left-4 md:left-1/2 md:-translate-x-1/2 top-6 md:top-1/2 md:-translate-y-1/2 z-10">
-                    <div className="w-8 h-8 rounded-full bg-soil border-2 border-gold/60 flex items-center justify-center text-sm">
-                      <span aria-hidden="true">{stage.icon}</span>
-                    </div>
+                  <div className="absolute left-0 md:left-1/2 md:-translate-x-1/2 top-0 md:top-1/2 md:-translate-y-1/2 z-10">
+                    <StageIcon icon={stage.icon} />
                   </div>
 
                   <div

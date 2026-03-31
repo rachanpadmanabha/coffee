@@ -8,7 +8,7 @@ const METHODS = [
     label: 'Washed',
     icon: Droplets,
     color: 'text-blue-400',
-    summary: 'Clean, bright, and transparent — lets the terroir sing.',
+    summary: 'Clean, bright, and transparent - lets the terroir sing.',
     steps: [
       { step: 'Harvest', detail: 'Hand-pick only ripe red cherries' },
       { step: 'Depulp', detail: 'Remove fruit skin within 12 hours' },
@@ -25,7 +25,7 @@ const METHODS = [
     label: 'Natural',
     icon: Sun,
     color: 'text-amber-400',
-    summary: 'Bold, fruity, and wine-like — the cherry does the work.',
+    summary: 'Bold, fruity, and wine-like - the cherry does the work.',
     steps: [
       { step: 'Harvest', detail: 'Select peak-ripeness cherries' },
       { step: 'Sort', detail: 'Float-test to remove underripes' },

@@ -13,8 +13,8 @@ gsap.registerPlugin(ScrollTrigger);
 const PANELS = [
   {
     label: 'Geography',
-    title: "Coorg — India's\nCoffee Capital",
-    body: "Nestled in the Western Ghats of Karnataka, Kodagu — known as Coorg — is where Indian coffee was born. At elevations between 900 and 1,200 metres, shrouded in monsoon mist for half the year, these ancient hills produce some of the world's most complex shade-grown Arabica and robust Robusta.",
+    title: "Coorg - India's\nCoffee Capital",
+    body: "Nestled in the Western Ghats of Karnataka, Kodagu - known as Coorg - is where Indian coffee was born. At elevations between 900 and 1,200 metres, shrouded in monsoon mist for half the year, these ancient hills produce some of the world's most complex shade-grown Arabica and robust Robusta.",
     image: uhluhwrg,
     alt: 'Shade-grown coffee plantation with sunlight filtering through tall trees in Coorg',
     accent: 'text-leaf',
@@ -22,7 +22,7 @@ const PANELS = [
   {
     label: 'The Farm',
     title: '2 Acres. 4 Seasons.\nOne Family.',
-    body: "Our estate sits at 1,050 metres, surrounded by silver oak and rosewood canopy. Six generations have tended these slopes — reading the soil, listening to the monsoon, hand-picking every cherry at peak ripeness. No machines. No shortcuts. Just the kind of patience that runs in the bloodline.",
+    body: "Our estate sits at 1,050 metres, surrounded by silver oak and rosewood canopy. Six generations have tended these slopes - reading the soil, listening to the monsoon, hand-picking every cherry at peak ripeness. No machines. No shortcuts. Just the kind of patience that runs in the bloodline.",
     image: coffee4,
     alt: 'Aerial view of a traditional Coorg coffee estate house nestled among plantation trees',
     accent: 'text-gold',
@@ -30,7 +30,7 @@ const PANELS = [
   {
     label: 'Varietals',
     title: 'Why Coorg Coffee\nis Different',
-    body: "Shade-grown under native canopy. Monsoon-washed by 2,500mm of annual rain. Slow-ripened at altitude. The result is a cup that carries notes of dark chocolate, black pepper, and wild cardamom — earthy yet refined, heavy-bodied with a clean, lingering finish that speaks of its terroir.",
+    body: "Shade-grown under native canopy. Monsoon-washed by 2,500mm of annual rain. Slow-ripened at altitude. The result is a cup that carries notes of dark chocolate, black pepper, and wild cardamom - earthy yet refined, heavy-bodied with a clean, lingering finish that speaks of its terroir.",
     image: coffee178o,
     alt: 'Ripe red and green coffee cherries growing on a branch in Coorg plantation',
     accent: 'text-cherry',
