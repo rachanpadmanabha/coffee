@@ -85,6 +85,34 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @layer components {
+  .order-input {
+    background: rgba(245, 236, 215, 0.04);
+    border: 1px solid rgba(245, 236, 215, 0.15);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    color: var(--color-parchment);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+  }
+
+  .order-input::placeholder {
+    color: rgba(212, 201, 176, 0.35);
+  }
+
+  .order-input:focus {
+    border-color: var(--color-gold);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(201, 146, 42, 0.12);
+  }
+
+  .order-input-error {
+    border-color: var(--color-cherry) !important;
+  }
+
+  .order-input-error:focus {
+    box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.15);
+  }
+
   .section-label {
     @apply font-body text-label uppercase tracking-[0.25em] text-gold;
   }

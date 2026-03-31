@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
@@ -12,6 +13,7 @@ const NAV_LINKS = [
 ];
 
 export default function Navbar() {
+  const navigate = useNavigate();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -56,14 +58,14 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <motion.a
-              href="#order"
+            <motion.button
+              onClick={() => navigate('/order')}
               className="bg-cherry text-parchment font-body text-sm font-semibold px-5 py-2.5 rounded-sm inline-block"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
             >
               Order a Bag
-            </motion.a>
+            </motion.button>
           </div>
 
           <button
@@ -107,16 +109,15 @@ export default function Navbar() {
                   {link.label}
                 </motion.a>
               ))}
-              <motion.a
-                href="#order"
-                onClick={() => setMobileOpen(false)}
+              <motion.button
+                onClick={() => { setMobileOpen(false); navigate('/order'); }}
                 className="bg-cherry text-parchment font-body text-lg font-semibold px-8 py-3 rounded-sm mt-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: NAV_LINKS.length * 0.08, duration: 0.5 }}
               >
                 Order a Bag
-              </motion.a>
+              </motion.button>
             </nav>
           </motion.div>
         )}

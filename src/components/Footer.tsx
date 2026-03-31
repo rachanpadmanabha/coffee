@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { useNavigate } from 'react-router-dom';
 import { MapPin, Globe, ExternalLink } from 'lucide-react';
 import LottiePlayer from './ui/LottiePlayer';
 import coffeeLoveLottie from '../assets/Coffee love.lottie';
@@ -12,6 +13,8 @@ const FOOTER_LINKS = [
 ];
 
 export default function Footer() {
+  const navigate = useNavigate();
+
   return (
     <footer className="relative bg-soil pt-24 pb-6 overflow-hidden">
       {/* Lottie steam behind closing line */}
@@ -34,14 +37,14 @@ export default function Footer() {
             <br className="hidden md:block" />
             and six generations of patience."
           </h2>
-          <motion.a
-            href="#order"
+          <motion.button
+            onClick={() => navigate('/order')}
             className="inline-flex items-center gap-3 px-10 py-4 bg-cherry hover:bg-cherry/80 text-parchment rounded-full text-sm uppercase tracking-[0.2em] font-body font-semibold transition-colors duration-300"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
           >
             Order a Bag
-          </motion.a>
+          </motion.button>
         </div>
 
         {/* Divider */}

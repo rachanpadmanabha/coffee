@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
+import { useNavigate } from 'react-router-dom';
 import { useInView } from '../hooks/useInView';
 import { Clock, Thermometer, Scale } from 'lucide-react';
 import h2rbfkhjb from '../assets/3h2rbfkhjb.png';
@@ -55,6 +56,7 @@ const METHODS = [
 ];
 
 export default function Brew() {
+  const navigate = useNavigate();
   const { ref, isInView } = useInView<HTMLDivElement>({ threshold: 0.1 });
   const prefersReduced = useReducedMotion();
 
@@ -169,8 +171,8 @@ export default function Brew() {
             ))}
 
             <div className="text-center mt-8">
-              <motion.a
-                href="#order"
+              <motion.button
+                onClick={() => navigate('/order')}
                 className="inline-flex items-center gap-3 px-10 py-4 bg-cherry hover:bg-cherry/80 text-parchment rounded-full text-sm uppercase tracking-[0.2em] font-body font-semibold transition-colors duration-300"
                 animate={{
                   boxShadow: [
@@ -183,7 +185,7 @@ export default function Brew() {
                 whileTap={{ scale: 0.97 }}
               >
                 Order a Bag
-              </motion.a>
+              </motion.button>
             </div>
           </div>
         </div>

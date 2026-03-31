@@ -40,6 +40,7 @@
  */
 
 import { useState } from 'react';
+import { Routes, Route } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -55,13 +56,14 @@ import Stats from './components/Stats';
 import Sustainability from './components/Sustainability';
 import Brew from './components/Brew';
 import Footer from './components/Footer';
+import OrderPage from './pages/OrderPage';
 
 gsap.registerPlugin(ScrollTrigger);
 gsap.defaults({ ease: 'power3.out', duration: 0.9 });
 
 const hasVisitedBefore = typeof window !== 'undefined' && localStorage.getItem('coorg-visited') === 'true';
 
-export default function App() {
+function HomePage() {
   const [loaded, setLoaded] = useState(hasVisitedBefore);
   const [showLoader, setShowLoader] = useState(!hasVisitedBefore);
 
@@ -93,5 +95,14 @@ export default function App() {
         </>
       )}
     </>
+  );
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/order" element={<OrderPage />} />
+    </Routes>
   );
 }
